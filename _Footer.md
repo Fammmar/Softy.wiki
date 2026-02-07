@@ -1,0 +1,1 @@
+![alt]("C:\Users\анна\Desktop\Frame 9.png")
