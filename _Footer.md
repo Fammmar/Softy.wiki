@@ -1,1 +1,1 @@
-![alt]("C:\Users\анна\Desktop\Frame 9.png")
+![alt](https://yandex.ru/images/search?from=tabbar&img_url=https%3A%2F%2Fi0.wp.com%2Favatars.mds.yandex.net%2Fget-vertis-journal%2F3911415%2F001.jpg_1747910601491%2Forig%3Fssl%3D1&lr=49&pos=6&rpt=simage&text=лшд4)
